@@ -13,19 +13,19 @@ You need a phone or computer, internet access, and an account with any AI assist
 
 ## Start here
 
-1. Read [Getting started](guides/getting-started.md).
-2. Read [Using AI safely](guides/using-ai-safely.md) before you type in any customer or business information.
-3. Complete [Find your first task](worksheets/find-your-first-task.md).
+1. Read [Getting started](getting-started.md).
+2. Read [Using AI safely](using-ai-safely.md) before you type in any customer or business information.
+3. Complete [Find your first task](find-your-first-task.md).
 4. Pick one prompt below and use it on real work this week.
-5. Record what happened in the [Four-week tracker](worksheets/four-week-tracker.md).
+5. Record what happened in the [Four-week tracker](four-week-tracker.md).
 
 ## Prompts
 
 | Prompt set | Use it for |
 |---|---|
-| [Customer messages](prompts/customer-messages.md) | Replies, complaints, payment reminders |
-| [Marketing](prompts/marketing.md) | WhatsApp Status posts, product descriptions, promotions |
-| [Money and records](prompts/money-and-records.md) | Costing, pricing, sales records |
+| [Customer messages](customer-messages.md) | Replies, complaints, payment reminders |
+| [Marketing](marketing.md) | WhatsApp Status posts, product descriptions, promotions |
+| [Money and records](money-and-records.md) | Costing, pricing, sales records |
 
 ## Contribute
 

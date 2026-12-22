@@ -20,4 +20,4 @@ Use AI for the same task for four weeks and record what really happens, includin
 - What did not: ______________________________
 - Decision: keep / change / stop
 
-Willing to share your result? See [CONTRIBUTING.md](../CONTRIBUTING.md). Leave out private business and customer details.
+Willing to share your result? See [CONTRIBUTING.md](CONTRIBUTING.md). Leave out private business and customer details.
